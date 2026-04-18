@@ -1,141 +1,141 @@
-# 一套更适合商业视觉的提示词框架：怎么让 GPT Image 2 更稳定地产出可用图片
+# A Better Prompt Framework for Commercial Visuals: How to Get More Usable Results from GPT Image 2
 
-## 为什么很多提示词“看起来很长”，结果还是不稳定
+## Why long prompts still produce unstable results
 
-因为真正影响结果的，不只是词多不多，而是结构清不清楚。
+Prompt length is not the real issue. Prompt structure is.
 
-一个可用于商业视觉的提示词，通常至少要交代清楚 5 个部分：
+A prompt for commercial visuals usually needs to define at least five things clearly:
 
-1. 主体是什么
-2. 画面目的是什么
-3. 风格和场景是什么
-4. 构图和镜头是什么
-5. 输出限制和细节要求是什么
+1. what the main subject is
+2. what the image is for
+3. what style and scene it should use
+4. what composition and camera treatment it needs
+5. what constraints and output requirements must be respected
 
-## 一个更适合商业图的提示词框架
+## A practical prompt framework for commercial images
 
-你可以直接套这个结构：
+You can use this structure directly.
 
-### 1. 目标主体
+### 1. Main subject
 
-先说清楚画面中最重要的对象：
+Start with the most important object in the image:
 
-- 是产品
-- 是人物
-- 是产品加人物
-- 是场景化氛围
+- a product
+- a person
+- a product with a person
+- a scene-driven atmosphere
 
-### 2. 使用场景
+### 2. Use case
 
-说明这张图是用来干什么的：
+Explain what the image will be used for:
 
-- 电商主图
-- 社媒封面
-- 广告视觉
-- 节日 campaign
-- 产品介绍页
+- ecommerce hero image
+- social media cover
+- advertising creative
+- seasonal campaign
+- product landing page
 
-这一部分非常重要，因为“用途”会反过来影响构图和信息密度。
+This part matters because use case directly affects composition and information density.
 
-### 3. 视觉风格
+### 3. Visual style
 
-例如：
+Examples include:
 
-- 极简高级
-- 明亮 clean
-- 电影感
-- 奶油柔光
-- 黑金奢感
-- 生活方式场景
+- minimal premium
+- bright and clean
+- cinematic
+- creamy soft light
+- luxury black-and-gold
+- lifestyle scene
 
-### 4. 构图与镜头
+### 4. Composition and camera direction
 
-这一段可以控制更稳定的商业输出：
+This section helps improve output stability:
 
-- 近景 / 中景 / 远景
-- 3:4 / 1:1 / 横幅
-- 产品居中 / 人物偏左 / 留白区在右侧
-- 柔和浅景深 / 清晰产品边缘 / 背景轻微虚化
+- close-up, medium shot, or wide shot
+- 3:4, 1:1, or banner layout
+- product centered, person placed left, or copy space reserved on the right
+- soft shallow depth of field, crisp product edges, lightly blurred background
 
-### 5. 细节与限制
+### 5. Details and constraints
 
-商业视觉最容易翻车的地方，往往在细节。
+Commercial visuals often fail in the details, so constraints matter a lot.
 
-你可以补充：
+You can add things like:
 
-- 保持产品颜色准确
-- 文字区域留白
-- 肌肤自然不过度磨皮
-- 避免杂乱背景
-- 画面适合广告投放
+- keep product color accurate
+- preserve clean copy space
+- keep skin natural without excessive smoothing
+- avoid cluttered backgrounds
+- make the image suitable for ad placement
 
-## 一个示例模板
+## A reusable example template
 
-下面是一套可改造的商业提示词模板：
+Here is a commercial prompt template you can adapt:
 
-“生成一张用于社媒推广的高质量商业视觉图片。主体是一款护肤产品，产品外观保持真实比例与颜色一致。整体风格高级、简洁、明亮，适合品牌营销内容。场景为柔和自然光下的现代极简桌面，带轻微生活方式氛围。构图以产品为视觉中心，右侧保留适合文案叠加的留白区域，背景整洁不过度复杂。镜头质感真实，产品边缘清晰，材质细节可见，整体适合广告素材与封面使用。”
+"Create a high-quality commercial visual for social media promotion. The main subject is a skincare product, and the product must keep its real proportions and accurate colors. The overall style should feel premium, clean, and bright, suitable for brand marketing content. The scene is a modern minimal tabletop in soft natural light with a subtle lifestyle atmosphere. The composition keeps the product as the visual center, with reserved negative space on the right for text overlay. The background should stay clean and not overly complex. The lens feel should be realistic, the product edges should remain sharp, and the material texture should be visible. The final image should be suitable for ad creatives and cover use." 
 
-## 如果你是图生图，还要多加一层约束
+## Add one more layer of constraints for image-to-image workflows
 
-当你上传参考图时，建议增加这类表达：
+If you upload a reference image, it helps to add constraints such as:
 
-- 保持主体轮廓一致
-- 保持产品配色一致
-- 保持人物面部特征一致
-- 在保持主体一致的前提下调整背景与氛围
+- preserve the subject outline
+- preserve product color consistency
+- preserve facial identity
+- adjust the background and atmosphere while keeping the subject stable
 
-这样结果会更稳定。
+That usually produces much more reliable results.
 
-## 商业提示词最常见的 4 个错误
+## Four common mistakes in commercial prompting
 
-### 错误 1：只描述“好看”
+### Mistake 1: Only describing something as "beautiful"
 
-“高级感”“氛围感”这种词可以用，但不能只靠这些词。
+Words like "premium" or "atmospheric" can help, but they are not enough on their own.
 
-### 错误 2：没交代用途
+### Mistake 2: Forgetting the use case
 
-同样一张图，用于广告和用于文章头图，构图需求完全不同。
+The same image will need a different composition if it is for an ad versus a blog cover.
 
-### 错误 3：没有明确主体
+### Mistake 3: Failing to define the main subject clearly
 
-如果主体不明确，模型很容易把资源分散到背景和装饰物上。
+If the subject is vague, the model will often spend too much attention on the background or decorative elements.
 
-### 错误 4：缺少限制条件
+### Mistake 4: Missing constraints
 
-商业图最怕跑偏，限制条件越明确，结果越容易可用。
+Commercial visuals fail when they drift. The clearer the constraints, the more usable the result tends to be.
 
-## 怎么提高复用率
+## How to improve prompt reuse over time
 
-建议你把提示词拆成三层：
+A useful system is to split your prompts into three layers:
 
-- 固定框架：品牌长期不变的风格要求
-- 场景变量：节日、活动、品类变化
-- 输出变量：不同平台尺寸和留白需求
+- fixed framework: long-term brand rules that rarely change
+- scenario variables: holiday, campaign, category, or seasonal changes
+- output variables: platform format, aspect ratio, and copy-space needs
 
-这样一来，你的提示词会越来越像“模板系统”，而不是每次临时重写。
+That makes your prompts feel more like a reusable system instead of something rewritten from scratch every time.
 
-## 去哪里直接试
+## Where to try it
 
-- 文生图：https://photogen.asia/text-to-image
-- 图生图：https://photogen.asia/generate
-- 批量生图：https://photogen.asia/batch-generate
+- Text to image: https://gptimage2.asia/text-to-image
+- Image to image: https://gptimage2.asia/generate
+- Batch generation: https://gptimage2.asia/batch-generate
 
 ## FAQ
 
-### 提示词一定要很长吗？
+### Do prompts always need to be long?
 
-不一定，关键是结构完整、信息明确。
+Not necessarily. What matters more is complete structure and clear information.
 
-### 商业图最关键的一段是什么？
+### Which part matters most in commercial prompting?
 
-通常是“用途 + 主体 + 构图限制”三者的组合。
+In many cases, the strongest combination is use case plus subject plus composition constraints.
 
-### 可以做团队模板吗？
+### Can this become a team template?
 
-非常建议。团队模板是提高稳定性和效率的关键。
+Absolutely. Shared prompt templates are one of the best ways to improve consistency and speed.
 
-## 总结
+## Final thought
 
-真正有效的提示词，不是文学创作，而是面向结果的视觉说明书。
+A truly effective prompt is not creative writing. It is a visual instruction sheet designed for a result.
 
-如果你想让 GPT Image 2 更稳定地产出可用商业图片，先优化提示词结构，通常比单纯不断重试更有效。
+If you want GPT Image 2 to produce more stable and more usable commercial visuals, improving prompt structure is usually more effective than endlessly retrying.
